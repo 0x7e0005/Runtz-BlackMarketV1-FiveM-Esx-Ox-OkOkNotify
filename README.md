@@ -1,2 +1,14 @@
-# Runtz-BlackMarketV1-FiveM-Esx-Ox-OkOkNotify
-a simple working black-market script with auto image detection/Configurable items with stock. 
+Runtz Black Market Customizable 
+-STOCK SYSTEM
+-AUTO IMAGE DETECTION
+-RANDOM SPAWN ON RESTART 
+-CUSTOMIZABLE ITEMS 
+-CUSTOMIZABLE SPAWN FOR PED
+---------------------------------------------
+dependencies {
+    'es_extended',
+    'ox_lib',
+    'ox_inventory',
+    'ox_target',
+    'okokNotify'
+}
