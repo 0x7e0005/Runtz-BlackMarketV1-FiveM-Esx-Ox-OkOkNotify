@@ -4,6 +4,7 @@ Runtz Black Market Customizable
 -RANDOM SPAWN ON RESTART 
 -CUSTOMIZABLE ITEMS 
 -CUSTOMIZABLE SPAWN FOR PED
+-WEBHOOK FOR DISCORD
 ---------------------------------------------
 dependencies {
     'es_extended',
@@ -12,3 +13,4 @@ dependencies {
     'ox_target',
     'okokNotify'
 }
+
